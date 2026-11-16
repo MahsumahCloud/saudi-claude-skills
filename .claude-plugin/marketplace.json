@@ -1,0 +1,21 @@
+{
+  "name": "saudi-claude-skills",
+  "owner": {
+    "name": "Mahsumah",
+    "url": "https://mahsumaah.sa"
+  },
+  "metadata": {
+    "description": "Arabic and Saudi-specific skills for Claude Code: RTL UI, ZATCA e-invoicing, PDPL, validators, Arabic copy, Hijri dates, Arabic code review.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "saudi-dev-skills",
+      "source": "./",
+      "description": "Seven bilingual skills for building software for Saudi Arabia and the Arab world.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["arabic", "rtl", "saudi", "zatca", "pdpl", "hijri", "validators"]
+    }
+  ]
+}

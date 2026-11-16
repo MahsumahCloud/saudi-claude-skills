@@ -1,0 +1,13 @@
+{
+  "name": "saudi-dev-skills",
+  "version": "1.0.0",
+  "description": "Skills for building software for Saudi Arabia and the Arab world: Arabic RTL interfaces, ZATCA e-invoicing, Saudi PDPL review, Saudi validators, Arabic copywriting, Hijri dates and Arabic code review. Bilingual (Arabic and English).",
+  "author": {
+    "name": "Mahsumah",
+    "url": "https://mahsumaah.sa"
+  },
+  "homepage": "https://github.com/MahsumahCloud/saudi-claude-skills",
+  "repository": "https://github.com/MahsumahCloud/saudi-claude-skills",
+  "license": "MIT AND CC-BY-4.0",
+  "keywords": ["arabic", "rtl", "saudi", "ksa", "zatca", "e-invoicing", "pdpl", "sdaia", "hijri", "umm-al-qura", "validators", "iban", "localization", "skills"]
+}

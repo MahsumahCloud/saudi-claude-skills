@@ -1,0 +1,15 @@
+{
+  "name": "saudi-claude-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic and Saudi-specific skills for Claude Code.",
+  "type": "module",
+  "license": "MIT AND CC-BY-4.0",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test && python3 -m unittest discover -s tests -p \"test_*.py\"",
+    "test:node": "node --test",
+    "test:py": "python3 -m unittest discover -s tests -p \"test_*.py\"",
+    "assets": "python3 assets/generate.py assets"
+  }
+}
